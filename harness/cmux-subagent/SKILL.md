@@ -44,7 +44,9 @@ For unattended agents, use `dontAsk` with an allowlist in `--settings`: anything
 
 Choose both for each agent at launch. Always pass `--effort`. If you omit it, the agent inherits the user's default effort, which could be anything.
 
-This table comes from measurements made in November 2026 on one private Python repo of about 150 files: 222 coding runs across every model and effort level, covering lookups, bug fixes, features touching 1 to 15 files, and code reviews, plus a no-tools reasoning test. Costs are API-equivalent dollars per successful task. The harness and results are in `~/.cache/coding-bench/`.
+The November 2026 study behind this table counted 499 runs. Of the 270 coding runs, 120 used the easy set and 150 used the hard set. The other 229 runs tested reasoning without tools.
+
+The coding tasks covered lookups, bug fixes, features touching 1 to 15 files, and code reviews in one private Python repo of about 150 files. Costs are API-equivalent dollars per successful task. The harness and results are in `~/.cache/coding-bench/`.
 
 | Slice | Model and effort | What was measured |
 |---|---|---|
